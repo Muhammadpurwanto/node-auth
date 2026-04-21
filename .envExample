@@ -1,0 +1,9 @@
+DATABASE_URL="mysql://user:password@localhost:3306/node_auth"
+DATABASE_USER=""
+DATABASE_PASSWORD=""
+DATABASE_NAME=""
+DATABASE_HOST="localhost"
+DATABASE_PORT=3306
+
+JWT_ACCESS_SECRET=access_secret_123
+JWT_REFRESH_SECRET=refresh_secret_123
